@@ -1,0 +1,25 @@
+{
+  "name": "tiny-catastrophe-bureau",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A papercraft Rube Goldberg desk puzzle. File a tiny catastrophe and keep it safe.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test:browser": "npm run build && node tests/browser.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/three": "^0.170.0",
+    "playwright": "1.49.1",
+    "typescript": "5.7.2",
+    "vite": "6.0.6"
+  }
+}
